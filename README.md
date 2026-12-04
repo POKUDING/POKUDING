@@ -11,18 +11,5 @@
 
 📫 How to reach me:  [![Gmail Badge](https://img.shields.io/badge/Gmail-d14836?style=flat-square&logo=Gmail&logoColor=white&link=mailto:yoseb95@gmail.com)](mailto:yoseb95@gmail.com)
 
-</div>
-<!--
-**POKUDING/POKUDING** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- - 🔭 I’m currently working on
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[![tokenfire: Lv.6 Beaconfire, 55,548,660,443 tokens burned](https://gist.githubusercontent.com/POKUDING/5c1578555c32c676b51f426d3ee6fd98/raw/scene-card-light.svg#gh-light-mode-only)](https://github.com/keemtj/tokenfire)
+[![tokenfire: Lv.6 Beaconfire, 55,548,660,443 tokens burned](https://gist.githubusercontent.com/POKUDING/5c1578555c32c676b51f426d3ee6fd98/raw/scene-card-dark.svg#gh-dark-mode-only)](https://github.com/keemtj/tokenfire)
